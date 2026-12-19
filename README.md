@@ -5,13 +5,15 @@
 We reprove Conjecture 51 of Alghafri and Dossou-Olory (arXiv:2612.00029v1, §8.3, p. 38) by extending the AFTD Platform’s size bound (4 December 2026, OP-2743, §3, item 3) to Gadagkar’s pair constraints (11 December 2026, aiXiv:2612.03516v1, Theorem 2). In a 2-connected graph with ℓ ≥ 1 marked and m unmarked vertices, at least max{0,m−(ℓ+b)(d−1)} deletions of d ≥ 1 unmarked vertices leave a connected set meeting each of b prescribed pairs. We count intervals in an st-numbering and attain all bounds on one cycle for each choice of parameters. The admissible two-vertex deletions determine equality in the total bound.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25415864](https://doi.org/10.5281/zenodo.25415864)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25415863](https://doi.org/10.5281/zenodo.25415863)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [alghafri-dossou-olory-2026-conjecture-51](https://mathesis-omega-research.apps.chrono-ai.fun/papers/alghafri-dossou-olory-2026-conjecture-51?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Sharp size bounds and equality for the marked-set conjecture of Alghafri and Dossou-Olory. An extension of the bounds of AFTD and Gadagkar. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/alghafri-dossou-olory-2026-conjecture-51?version=2
+Haobo Ma, Wenlin Zhang (2026). Sharp size bounds and equality for the marked-set conjecture of Alghafri and Dossou-Olory. An extension of the bounds of AFTD and Gadagkar. Mathesis, version 2. https://doi.org/10.5281/zenodo.25415864
 
 ## Statement progress
 
