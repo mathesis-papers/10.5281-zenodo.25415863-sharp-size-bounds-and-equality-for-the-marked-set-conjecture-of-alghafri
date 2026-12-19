@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Sharp size bounds and equality for the marked-set conjecture of Alghafri and Dossou-Olory. An extension of the bounds of AFTD and Gadagkar"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-19"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/alghafri-dossou-olory-2026-conjecture-51?version=2"
+license: "CC-BY-4.0"

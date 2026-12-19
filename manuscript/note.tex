@@ -1,0 +1,263 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sharp size bounds and equality for the marked-set conjecture of Alghafri and Dossou-Olory},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Extensions of AFTD and Gadagkar with pair constraints; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Sharp size bounds and equality for the marked-set conjecture of Alghafri and Dossou-Olory\\[3pt]
+\large An extension of the bounds of AFTD and Gadagkar}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We reprove Conjecture~51 of Alghafri and Dossou-Olory
+(arXiv:2612.00029v1, \S8.3, p.~38) by extending the AFTD Platform's
+size bound (4 December 2026, OP-2743, \S3, item~3) to Gadagkar's
+pair constraints (11 December 2026, aiXiv:2612.03516v1, Theorem~2).
+In a 2-connected graph with $\ell\ge1$ marked and $m$ unmarked vertices,
+at least $\max\{0,m-(\ell+b)(d-1)\}$ deletions of $d\ge1$ unmarked
+vertices leave a connected set meeting each of $b$ prescribed pairs.
+We count intervals in an $st$-numbering and attain all bounds on one
+cycle for each choice of parameters. The admissible two-vertex deletions
+determine equality in the total bound.
+\end{abstract}
+
+For a finite simple graph $B$ and a nonempty set $S\subseteq V(B)$,
+write $N(B)_S$ for the number of sets $A\supseteq S$ for which $B[A]$ is
+connected. Alghafri and Dossou-Olory \cite[\S8.3, Conjecture~51]{source}
+conjecture that for every 2-connected $B$ of order $k$ and $|S|=\ell\ge1$,
+\[
+ N(B)_S\ge 1+\mu_\ell(k-\ell),\qquad
+ \mu_\ell(m)=\min_{\substack{g_1,\ldots,g_\ell\in\mathbb Z_{\ge0}\\
+                              \sum_i g_i=m}}
+                 \sum_{i=1}^{\ell}\binom{g_i+1}{2}.
+\]
+They establish the bound when $\ell\ge k/2$, when the marks lie on a common
+cycle, and computationally when $k\le9$ \cite[Lemma~52]{source}.
+The AFTD Platform \cite[\S3, item~3]{aftd} proves the size bound
+$\max\{0,k-\ell d\}$ for deletions of size $d$ and its sum using an $st$-order.
+Gadagkar \cite[Theorem~2, p.~2]{gadagkar} proves a total-count lower bound
+when the connected sets must additionally intersect each member of a
+multiset of vertex pairs, using induction on an ear decomposition.
+Counting intervals in the $st$-order gives the size refinement of this
+pair-hitting bound and shows simultaneous attainment.
+
+\begin{theorem}\label{thm:main}
+Let $B$ be a finite simple 2-connected graph of order $k\ge3$, and let
+$S\subseteq V(B)$ have size $\ell\ge1$. Let $\mathcal P=(P_1,\ldots,P_b)$
+be a list of two-element subsets of $V(B)$, with repetitions allowed.
+Put $m=k-\ell$ and $h=\ell+b$. Let $a_d(B,S;\mathcal P)$ count the
+sets $D\subseteq V(B)\setminus S$ of size $d$ for which $B[V(B)\setminus D]$
+is connected and $P_i\nsubseteq D$ for every $i$. Then $a_0(B,S;\mathcal P)=1$
+and, for every $1\le d\le m$,
+\begin{equation}\label{eq:profile}
+ a_d(B,S;\mathcal P)\ge (m-h(d-1))_+,
+ \qquad x_+=\max\{x,0\}.
+\end{equation}
+For every $k,\ell,b$ in these ranges, a cycle with a suitable choice of
+$S$ and $\mathcal P$ attains equality for all $d$ simultaneously.
+\end{theorem}
+
+\begin{proof}
+Choose $s\in S$ and a neighbor $t$ of $s$. The classical $st$-numbering
+theorem of Lempel, Even and Cederbaum (see \cite[abstract]{eventarjan})
+gives a vertex order $v_1=s,\ldots,v_k=t$ in which each interior vertex
+has both an earlier and a later neighbor. Every nonempty prefix is
+connected by descending to $s$ along earlier neighbors, and every
+nonempty suffix is connected by ascending to $t$ along later neighbors.
+
+The order starts at a mark. Take the $\ell$ unmarked gaps immediately
+after the marks, including the gap after the last mark, allowing empty gaps.
+Let their lengths be $g_1,\ldots,g_\ell$. Deleting a nonempty
+interval in any one gap leaves a nonempty prefix and possibly a suffix.
+If the suffix is nonempty, $st$ joins it to the prefix. Distinct intervals
+give distinct deletion sets. The number of interval deletions of size $d$ is
+\[
+ \sum_{i=1}^{\ell}(g_i-d+1)_+
+             \ge \biggl(\sum_{i=1}^{\ell}(g_i-d+1)\biggr)_+
+             =(k-\ell d)_+ .
+\]
+For a pair at positions $u<v$ of the order, an interval of length $d$
+containing both must begin between $v-d+1$ and $u$. There are at most
+$d-1$ such intervals, since $v-u\ge1$. Each of the $b$ pairs therefore
+excludes at most $d-1$ of the counted deletions. The union bound gives
+$a_d(B,S;\mathcal P)\ge (k-\ell d-b(d-1))_+$, which is \eqref{eq:profile}.
+The empty deletion is admissible.
+
+On a cycle, a nonempty proper deletion leaves a connected induced graph
+exactly when the deleted vertices form one cyclic interval: two or more
+deleted runs separate the surviving runs. Since the surviving set contains
+$S$, each such interval lies in a single unmarked cyclic gap.
+If $m\ge h$, partition the $m$ unmarked vertices into $h$ consecutive
+blocks of lengths $q$ or $q+1$, where $m=hq+\rho$ and $0\le\rho<h$.
+Place $\ell$ marks on the cycle with one block after each of the first
+$\ell-1$ marks and $b+1$ blocks after the last mark. Prescribe the $b$
+adjacent pairs across the boundaries of the latter blocks. An interval
+avoiding all marks and containing no prescribed pair lies within a single
+block. Its count for each $d$ is
+$(h-\rho)(q-d+1)_++\rho(q-d+2)_+=(m-h(d-1))_+$,
+where the equality follows by considering $d\le q+1$ and $d\ge q+2$.
+
+If $m<h$ and $m\ge\ell$, put one unmarked vertex in each of the first
+$\ell-1$ gaps and $m-\ell+1$ in the last gap. Prescribe all $m-\ell$
+adjacent unmarked pairs in that last gap. Any gap interval of length at least
+two then contains a prescribed pair. If $m<\ell$, put at most one
+unmarked vertex in each gap. In either case, complete the list to length
+$b$ using repetitions of a pair containing a mark, which impose no
+restriction. The only nonempty admissible deletions are singletons,
+as required by \eqref{eq:profile}. This also covers $m=0$.
+\end{proof}
+
+\begin{corollary}\label{cor:total}
+Under the hypotheses of Theorem~\ref{thm:main}, the total number of
+admissible sets is at least $1+\mu_h(m)$, and this is sharp.
+In particular $N(B)_S\ge1+\mu_\ell(m)$, as in Conjecture~51.
+\end{corollary}
+\begin{proof}
+Write $m=hq+\rho$, $0\le\rho<h$. For each $d$ the right-hand side of
+\eqref{eq:profile} equals $(h-\rho)(q-d+1)_++\rho(q-d+2)_+$.
+Sum over $d$ and use $\sum_{d=1}^m (g-d+1)_+=\binom{g+1}{2}$
+for $0\le g\le m$. In the triangular cost, moving a unit from a gap of size
+$x$ to one of size $y$ when $x\ge y+2$ decreases the cost by $x-y-1>0$.
+Thus the balanced list gives the minimum $\mu_h(m)$. The cycle construction
+in Theorem~\ref{thm:main} attains every size bound. For $b=0$, the count
+on any marked cycle is the triangular cost of its actual gaps plus one,
+so equality on cycles is equivalent to balance.
+\end{proof}
+
+\paragraph{Reading equality from pairs.}
+Form a graph $H$ on the $m$ unmarked vertices. Join $u,v$ if deleting
+them leaves $B$ connected and $\{u,v\}$ is not prescribed. Thus each
+edge is an admissible deletion of size two. Count isolated vertices as
+paths of order one.
+
+\begin{theorem}\label{cor:cuts}
+If $|E(H)|=(m-h)_+$, then $H$ is a union of $\min(m,h)$ disjoint
+paths. The nonempty admissible deletions are exactly the nonempty
+intervals of these paths. Equality in Corollary~\ref{cor:total} holds
+if and only if this edge count holds and the path orders, padded with
+zeros to length $h$, differ by at most one.
+\end{theorem}
+\begin{proof}
+For any admissible deletion $D$, take consecutive members $u,v$ of $D$
+in the $st$-order. The vertices strictly between them all survive.
+In $B-\{u,v\}$, the connected set $V(B)\setminus D$ contains $s$.
+The prefix before $u$ connects to $s$, and the suffix after $v$, if
+nonempty, connects to $s$ via $t$. These three sets cover all remaining
+vertices. Hence $B-\{u,v\}$ is connected, and $D$ contains no prescribed
+pair, so $uv\in E(H)$.
+
+If $m\le h$, the edge count makes $H$ edgeless, so the preceding
+argument rules out every deletion of size at least two. Suppose $m>h$.
+In the $\ell$ unmarked gaps of the order there are at least $m-\ell$
+pairs of consecutive vertices. All give edges of $H$ except for at most
+$b$ prescribed pairs. Since $H$ has exactly $m-\ell-b$ edges, these
+account for every edge. They form disjoint paths in the order, with
+$m-|E(H)|=h$ components. By the first paragraph every admissible
+nonempty deletion is an interval in one path. Conversely each such
+interval lies in a single gap, so its complement is connected.
+An interval could contain a nonadjacent prescribed pair only if some
+prescription were unused in removing consecutive pairs. Equality in the
+edge count forces all $b$ prescriptions to remove distinct consecutive
+pairs, none internal to a path.
+
+Total equality forces equality at every size by Theorem~\ref{thm:main}
+and summation, hence the edge count (automatic for $m<2$). Given that
+count, the path orders $p_i$ give total $1+\sum_i\binom{p_i+1}{2}$.
+The balancing argument of Corollary~\ref{cor:total} finishes the proof.
+\end{proof}
+
+For $m\le h$ equality thus means that every unmarked pair disconnects
+$B$ upon deletion or is prescribed. In the example $K_{2,r}$ of
+\cite[p.~39]{source}, mark the $r\ge3$ vertices of degree two and take
+$b=0$. The two unmarked vertices form a cut, giving exactly three sets.
+
+\begin{corollary}\label{cor:weighted}
+Let $R$ be a set of $j\ge1$ distinct vertices of a 2-connected graph $B$
+of order $k\ge3$ and let $y_r>0$ for $r\in R$.
+Write $e_i(y)=\sum_{T\subseteq R,\,|T|=i}\prod_{r\in T}y_r$.
+Then
+\[
+ \sum_{\substack{\varnothing\ne A\subseteq V(B)\\ B[A]\ \mathrm{connected}}}
+      \prod_{r\in A\cap R}(1+y_r)
+ \ge k^2-k+1+\sum_{i=1}^j (1+\mu_i(k-i))e_i(y).
+\]
+Equality requires a cycle and holds on it exactly when every pair of
+roots has cyclic distance $\lfloor k/2\rfloor$. In particular the
+inequality is strict for $j\ge3$ and $k\ge4$.
+\end{corollary}
+\begin{proof}
+Write $N(B)$ for the number of nonempty connected induced vertex sets.
+Expanding the products gives $N(B)+\sum_{\varnothing\ne T\subseteq R}
+N(B)_T\prod_{r\in T}y_r$, as in the block factorization of
+\cite[Lemma~6(c)]{source}. Apply Corollary~\ref{cor:total} to each
+$T$ and use $N(B)\ge k^2-k+1$ with equality only on cycles
+\cite[Corollary~12]{source}. If equality holds, $B$ is a cycle and
+all its marked pairs must have balanced gaps, hence must be at cyclic
+distance $\lfloor k/2\rfloor$. For even $k\ge4$ each vertex has a unique
+such partner. For odd $k\ge5$ the graph of these pairs is a cycle of
+length $k$: the step $(k-1)/2$ is coprime to $k$. Neither graph has
+a triangle, so three pairwise balanced marks are impossible. Conversely,
+for $j\le2$ the distance condition balances every nonempty subset of the
+roots. On a triangle every subset of roots is likewise balanced.
+\end{proof}
+
+Corollary~\ref{cor:weighted} establishes the block factor and strictness
+described on p.~39 of \cite{source}, and supplies the factor sought in
+\S8.4, item~2(i). Comparing arbitrary branching block--cut trees with
+chains, as required by Conjecture~1, remains a separate problem.
+
+\paragraph{Proof coverage.}
+The Lean declaration \href{https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/Graph/MarkedConnected/Conjecture51.lean#L269}{\texttt{MarkedConnected.conjecture51}}
+proves the original total inequality for $b=0$, using
+\href{https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/Graph/MarkedConnected/STNumbering.lean#L170}{\texttt{exists\_stOrder}}
+for the adjacent-endpoint order. AFTD's Lean declarations give the
+\href{https://github.com/rainwangphy/aftd-platform/blob/68976f163ab92aaa1aad26ef3847b8793cf1602c/lean/AFTD/Kb/Tcs/TwoConnectedMarkedConnectedSetBalancedGapBound.lean#L246}{balanced total}
+and the \href{https://github.com/rainwangphy/aftd-platform/blob/68976f163ab92aaa1aad26ef3847b8793cf1602c/lean/AFTD/Kb/Tcs/TwoConnectedMarkedConnectedSetsEachOrderLowerBound.lean#L93}{bound at each size}
+for $b=0$. The pair constraints, sharpness, equality criterion and
+weighted bound have written proofs here. Python checks the size bounds
+and path criterion on all labelled graphs satisfying the hypotheses
+of orders 3--5 with $b\le2$, and the extremal cycles of orders 3--12
+with $0\le b\le k$.
+
+\begin{thebibliography}{9}
+\bibitem{source} A. Alghafri and A. A. V. Dossou-Olory,
+\emph{Graphs with a given number of cut vertices and the fewest connected
+induced subgraphs}, arXiv:2612.00029v1 (2026).
+\url{https://arxiv.org/abs/2612.00029v1}.
+\bibitem{aftd} AFTD Platform,
+\emph{Transferring an Internal Antipodal Cycle Bead into an End Gadget
+Strictly Decreases Connected Induced Subgraph Counts}, 4 December 2026,
+\S3, item~3.
+\url{https://rainwangphy.github.io/aftd-platform/blog/2026-12-04-op-2743/}.
+\bibitem{gadagkar} R. Gadagkar,
+\emph{An Unconditional Proof of the Alghafri--Dossou-Olory Block Bound
+for Connected Induced Subgraphs}, aiXiv:2612.03516v1 (11 December 2026).
+\url{https://aixiv.online/abs/2612.03516v1}.
+\bibitem{eventarjan} S. Even and R. E. Tarjan,
+\emph{Computing an $st$-numbering}, Theoret. Comput. Sci.\ \textbf{2} (1976),
+339--344. \url{https://doi.org/10.1016/0304-3975(76)90086-4}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative
+Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

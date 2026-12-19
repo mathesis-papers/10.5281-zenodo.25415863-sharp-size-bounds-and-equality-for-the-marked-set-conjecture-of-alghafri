@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 76243,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "a9089e34c17f2672c35ebe47273cc3c7e7c2ce23fff2d0be364753a353e988d6",
+      "sha256": "a9089e34c17f2672c35ebe47273cc3c7e7c2ce23fff2d0be364753a353e988d6"
+    },
+    "source": {
+      "bytes": 11399,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "dd9e7c0d44862a9afed4c11100a8f153b79955b54e5c0d9fdb700bcda39ac45b",
+      "sha256": "dd9e7c0d44862a9afed4c11100a8f153b79955b54e5c0d9fdb700bcda39ac45b"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We reprove Conjecture 51 of Alghafri and Dossou-Olory (arXiv:2612.00029v1, §8.3, p. 38) by extending the AFTD Platform’s size bound (4 December 2026, OP-2743, §3, item 3) to Gadagkar’s pair constraints (11 December 2026, aiXiv:2612.03516v1, Theorem 2). In a 2-connected graph with ℓ ≥ 1 marked and m unmarked vertices, at least max{0,m−(ℓ+b)(d−1)} deletions of d ≥ 1 unmarked vertices leave a connected set meeting each of b prescribed pairs. We count intervals in an st-numbering and attain all bounds on one cycle for each choice of parameters. The admissible two-vertex deletions determine equality in the total bound.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "9d2636e59eab5299077dea39f94d04b45c3b470f",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/Graph/MarkedConnected/Conjecture51.lean#L269"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 76243,
+      "sha256": "a9089e34c17f2672c35ebe47273cc3c7e7c2ce23fff2d0be364753a353e988d6",
+      "url": "/api/v1/collected-papers/alghafri-dossou-olory-2026-conjecture-51/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T11:00:36.418282389Z",
+    "record": "alghafri-dossou-olory-2026-conjecture-51",
+    "repository_name": "10.5281-zenodo.25415863-sharp-size-bounds-and-equality-for-the-marked-set-conjecture-of-alghafri",
+    "source": {
+      "bytes": 11399,
+      "sha256": "dd9e7c0d44862a9afed4c11100a8f153b79955b54e5c0d9fdb700bcda39ac45b",
+      "url": "/api/v1/collected-papers/alghafri-dossou-olory-2026-conjecture-51/files/source?version=2"
+    },
+    "title": "Sharp size bounds and equality for the marked-set conjecture of Alghafri and Dossou-Olory. An extension of the bounds of AFTD and Gadagkar",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T11:00:36.418282389Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "alghafri-dossou-olory-2026-conjecture-51"
+  }
+}

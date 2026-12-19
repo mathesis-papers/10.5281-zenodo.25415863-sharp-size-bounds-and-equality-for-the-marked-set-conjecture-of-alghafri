@@ -1,0 +1,23 @@
+{
+  "id": "alghafri-dossou-olory-2026-conjecture-51",
+  "revision": 2,
+  "problem_ids": [
+    "alghafri-dossou-olory-2026-conjecture-51"
+  ],
+  "topic": "Minimum counts of connected induced sets containing a nonempty marked set in a 2-connected graph",
+  "title": "Sharp size bounds and equality for the marked-set conjecture of Alghafri and Dossou-Olory. An extension of the bounds of AFTD and Gadagkar",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We reprove Conjecture 51 of Alghafri and Dossou-Olory (arXiv:2612.00029v1, §8.3, p. 38) by extending the AFTD Platform’s size bound (4 December 2026, OP-2743, §3, item 3) to Gadagkar’s pair constraints (11 December 2026, aiXiv:2612.03516v1, Theorem 2). In a 2-connected graph with ℓ ≥ 1 marked and m unmarked vertices, at least max{0,m−(ℓ+b)(d−1)} deletions of d ≥ 1 unmarked vertices leave a connected set meeting each of b prescribed pairs. We count intervals in an st-numbering and attain all bounds on one cycle for each choice of parameters. The admissible two-vertex deletions determine equality in the total bound.",
+  "summary": "A marked cycle attains all size bounds simultaneously. Total equality holds exactly when the admissible pairs form min(m,ℓ+b) disjoint paths of balanced orders after padding with zeros to length ℓ+b. The written proofs also characterize equality in the weighted block bound. MarkedConnected.conjecture51 proves the original total inequality in Lean. AFTD’s Lean results include its size refinement without prescribed pairs.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/Graph/MarkedConnected/Conjecture51.lean#L269"
+}

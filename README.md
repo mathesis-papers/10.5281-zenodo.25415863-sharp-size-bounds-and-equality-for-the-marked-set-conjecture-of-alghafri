@@ -1,21 +1,29 @@
-# Mathesis paper template
+# Sharp size bounds and equality for the marked-set conjecture of Alghafri and Dossou-Olory. An extension of the bounds of AFTD and Gadagkar
 
-One repository for one exact Mathesis paper version. This template has no selected paper or public books. The pinned upstream examples remain in `books/` for local reference and are hidden from every publication command.
+**Authors:** Haobo Ma, Wenlin Zhang
 
-Authors can start from the [Mathesis LaTeX manuscript template](docs/layer-mathesis/MANUSCRIPT.md) for papers and short notes. Our own short notes use it as their default reference; sections and length follow the mathematical argument.
+We reprove Conjecture 51 of Alghafri and Dossou-Olory (arXiv:2612.00029v1, §8.3, p. 38) by extending the AFTD Platform’s size bound (4 December 2026, OP-2743, §3, item 3) to Gadagkar’s pair constraints (11 December 2026, aiXiv:2612.03516v1, Theorem 2). In a 2-connected graph with ℓ ≥ 1 marked and m unmarked vertices, at least max{0,m−(ℓ+b)(d−1)} deletions of d ≥ 1 unmarked vertices leave a connected set meeting each of b prescribed pairs. We count intervals in an st-numbering and attain all bounds on one cycle for each choice of parameters. The admissible two-vertex deletions determine equality in the total bound.
 
-Start an executable Lean workspace with pinned Mathlib and trusted proof CI:
+- PDF: [frozen public file](paper.pdf)
+- License: CC-BY-4.0
+- Version: 2
+- Mathesis record: [alghafri-dossou-olory-2026-conjecture-51](https://mathesis-omega-research.apps.chrono-ai.fun/papers/alghafri-dossou-olory-2026-conjecture-51?version=2)
 
-```sh
-bash docs/layer-mathesis/mathesis harness-setup --repository OWNER/PAPER --branch main
-```
+## How to cite
 
-[Runnable harness, exact source admission and tests](docs/layer-mathesis/HARNESS.md) ·
-[Contribute a proof with your editor or AI · 提交证明](docs/layer-mathesis/CONTRIBUTE.md).
-One main theorem is optional; a paper may have multiple targets. Trureturing is
-an optional pinned profile. The included Lean demo is a non-credit engineering
-test, separate from the research registry.
+Haobo Ma, Wenlin Zhang (2026). Sharp size bounds and equality for the marked-set conjecture of Alghafri and Dossou-Olory. An extension of the bounds of AFTD and Gadagkar. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/alghafri-dossou-olory-2026-conjecture-51?version=2
 
-The upstream books template supplies the machinery; the Mathesis layer supplies the publisher adapter and the [enforced four-zone layout](docs/layer-mathesis/LAYOUT.md).
+## Statement progress
 
-Use [the publisher pipeline](docs/layer-mathesis/PIPELINE.md) to import a public projection with `bash docs/layer-mathesis/mathesis fill`. It creates the paper record, one bilingual content skeleton and a generated paper README. Upgrade with `tbook template update`; keep preparation run records outside the repository.
+| Statement | Formalization status | Source | Verification basis |
+|---|---|---|---|
+| Theorem (s1) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/Graph/MarkedConnected/Conjecture51.lean#L269) | No public receipt |
+| Corollary (s2) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/Graph/MarkedConnected/Conjecture51.lean#L269) | No public receipt |
+| Theorem (s3) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/Graph/MarkedConnected/Conjecture51.lean#L269) | No public receipt |
+| Corollary (s4) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/Graph/MarkedConnected/Conjecture51.lean#L269) | No public receipt |
+
+## Prove a result from this paper
+
+For a ready paper-owned target, read its statement, mathematical value and source in `lean/targets.json`, then the exact proposition in `lean/targets/TARGET_ID/Target.lean`. In GitHub's browser editor, edit `lean/proofs/TARGET_ID/Solution.lean` and optional helpers under `lean/proofs/TARGET_ID/Modules/`, then open one target per pull request. Read the **Mathesis paper proof** check on that revision. This route needs no local Rust or Lean build, NyxID API token or shared-request registration. See [CONTRIBUTING.md](CONTRIBUTING.md) for the proof declaration, optional local setup and other contribution routes.
+
+Mathesis aggregates paper targets and existing shared requests in one task pool and leaderboard, preserving original proof evidence and existing credit eligibility. Original paper authors and proof contributors remain separate; `formalization/nodes.json` retains the projected statement evidence and attribution. If this repository has no ready paper-owned target, follow the target's linked action in the Mathesis task pool.

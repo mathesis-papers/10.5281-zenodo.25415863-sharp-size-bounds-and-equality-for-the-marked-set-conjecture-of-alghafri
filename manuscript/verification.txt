@@ -1,0 +1,8 @@
+Order 3: 1 labeled 2-connected graphs, 7 marked sets; size bounds and the pair-cut criterion hold.
+Order 4: 10 labeled 2-connected graphs, 150 marked sets; size bounds and the pair-cut criterion hold.
+Order 5: 238 labeled 2-connected graphs, 7378 marked sets; size bounds and the pair-cut criterion hold.
+Orders 3–12: 75 balanced cycle mark placements; all sizes attain equality.
+Order 3: 70 graph/mark/pair-family triples with 0–2 pairs. Size bounds and path criterion hold.
+Order 4: 4200 graph/mark/pair-family triples with 0–2 pairs. Size bounds and path criterion hold.
+Order 5: 486948 graph/mark/pair-family triples with 0–2 pairs. Size bounds and path criterion hold.
+Orders 3–12: 720 cycle configurations with 0–k pairs; all size bounds attained.

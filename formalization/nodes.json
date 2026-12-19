@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:alghafri-dossou-olory-2026-conjecture-51:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "9d2636e59eab5299077dea39f94d04b45c3b470f",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/Graph/MarkedConnected/Conjecture51.lean#L269"
+      },
+      "lineage": "collected:alghafri-dossou-olory-2026-conjecture-51:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alghafri-dossou-olory-2026-conjecture-51",
+      "scope": "in_scope",
+      "statement": "Let $B$ be a finite simple 2-connected graph of order $k\\ge3$, and let\n$S\\subseteq V(B)$ have size $\\ell\\ge1$. Let $\\mathcal P=(P_1,\\ldots,P_b)$\nbe a list of two-element subsets of $V(B)$, with repetitions allowed.\nPut $m=k-\\ell$ and $h=\\ell+b$. Let $a_d(B,S;\\mathcal P)$ count the\nsets $D\\subseteq V(B)\\setminus S$ of size $d$ for which $B[V(B)\\setminus D]$\nis connected and $P_i\\nsubseteq D$ for every $i$. Then $a_0(B,S;\\mathcal P)=1$\nand, for every $1\\le d\\le m$,\n\\begin{equation}\n a_d(B,S;\\mathcal P)\\ge (m-h(d-1))_+,\n \\qquad x_+=\\max\\{x,0\\}.\n\\end{equation}\nFor every $k,\\ell,b$ in these ranges, a cycle with a suitable choice of\n$S$ and $\\mathcal P$ attains equality for all $d$ simultaneously.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp size bounds and equality for the marked-set conjecture of Alghafri and Dossou-Olory. An extension of the bounds of AFTD and Gadagkar",
+      "toolchain": null,
+      "version": 2,
+      "work": "alghafri-dossou-olory-2026-conjecture-51"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:alghafri-dossou-olory-2026-conjecture-51:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "9d2636e59eab5299077dea39f94d04b45c3b470f",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/Graph/MarkedConnected/Conjecture51.lean#L269"
+      },
+      "lineage": "collected:alghafri-dossou-olory-2026-conjecture-51:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alghafri-dossou-olory-2026-conjecture-51",
+      "scope": "in_scope",
+      "statement": "Under the hypotheses of Theorem~\\ref{thm:main}, the total number of\nadmissible sets is at least $1+\\mu_h(m)$, and this is sharp.\nIn particular $N(B)_S\\ge1+\\mu_\\ell(m)$, as in Conjecture~51.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp size bounds and equality for the marked-set conjecture of Alghafri and Dossou-Olory. An extension of the bounds of AFTD and Gadagkar",
+      "toolchain": null,
+      "version": 2,
+      "work": "alghafri-dossou-olory-2026-conjecture-51"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:alghafri-dossou-olory-2026-conjecture-51:2:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "9d2636e59eab5299077dea39f94d04b45c3b470f",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/Graph/MarkedConnected/Conjecture51.lean#L269"
+      },
+      "lineage": "collected:alghafri-dossou-olory-2026-conjecture-51:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alghafri-dossou-olory-2026-conjecture-51",
+      "scope": "in_scope",
+      "statement": "If $|E(H)|=(m-h)_+$, then $H$ is a union of $\\min(m,h)$ disjoint\npaths. The nonempty admissible deletions are exactly the nonempty\nintervals of these paths. Equality in Corollary~\\ref{cor:total} holds\nif and only if this edge count holds and the path orders, padded with\nzeros to length $h$, differ by at most one.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp size bounds and equality for the marked-set conjecture of Alghafri and Dossou-Olory. An extension of the bounds of AFTD and Gadagkar",
+      "toolchain": null,
+      "version": 2,
+      "work": "alghafri-dossou-olory-2026-conjecture-51"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:alghafri-dossou-olory-2026-conjecture-51:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "9d2636e59eab5299077dea39f94d04b45c3b470f",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/Graph/MarkedConnected/Conjecture51.lean#L269"
+      },
+      "lineage": "collected:alghafri-dossou-olory-2026-conjecture-51:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alghafri-dossou-olory-2026-conjecture-51",
+      "scope": "in_scope",
+      "statement": "Let $R$ be a set of $j\\ge1$ distinct vertices of a 2-connected graph $B$\nof order $k\\ge3$ and let $y_r>0$ for $r\\in R$.\nWrite $e_i(y)=\\sum_{T\\subseteq R,\\,|T|=i}\\prod_{r\\in T}y_r$.\nThen\n\\[\n \\sum_{\\substack{\\varnothing\\ne A\\subseteq V(B)\\\\ B[A]\\ \\mathrm{connected}}}\n      \\prod_{r\\in A\\cap R}(1+y_r)\n \\ge k^2-k+1+\\sum_{i=1}^j (1+\\mu_i(k-i))e_i(y).\n\\]\nEquality requires a cycle and holds on it exactly when every pair of\nroots has cyclic distance $\\lfloor k/2\\rfloor$. In particular the\ninequality is strict for $j\\ge3$ and $k\\ge4$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp size bounds and equality for the marked-set conjecture of Alghafri and Dossou-Olory. An extension of the bounds of AFTD and Gadagkar",
+      "toolchain": null,
+      "version": 2,
+      "work": "alghafri-dossou-olory-2026-conjecture-51"
+    }
+  ]
+}
